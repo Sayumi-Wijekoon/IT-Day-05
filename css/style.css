@@ -9,3 +9,7 @@ body{
 .card-design{
     margin-top: 30px;
 }
+
+.my-input{
+    width: 300px;
+}
